@@ -1,0 +1,12 @@
+[Unit]
+Description=Telegram yordamchi
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/tgassistant
+ExecStart=/opt/tgassistant/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
